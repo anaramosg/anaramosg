@@ -8,7 +8,7 @@
 
 ## ⭒ About me ⭒
 
-I’m a second-year Multiplatform Application Development student. I love web and app design, and I’m always tinkering with new ways to make interfaces feel fresh and a bit more fun to use. Always learning, always trying something new.
+I’m a second-year Multiplatform Application Development student. I'm into web and app design, and I’m always tinkering with new ways to make interfaces feel fresh and a bit more fun to use. Always learning, always trying something new.
 <p align='center'>
 </p>
 </td>
